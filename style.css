@@ -1,0 +1,35 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      background-color: rgb(241, 237, 237);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      
+     
+}
+.content {
+
+    
+ 
+}
+.aa{
+    display: flex;
+    gap: 20px;
+    
+}
+label{
+    display: block;
+}
+.single-label{
+    display: inline;
+    
+}
+.button-single{
+    background-color: blue;
+    width: 500px;
+    padding: 12px;
+}
+.email-single{
+    width:100%;
+}
